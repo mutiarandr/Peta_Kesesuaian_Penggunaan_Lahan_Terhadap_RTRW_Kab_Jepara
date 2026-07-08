@@ -1,0 +1,1 @@
+# Peta_Kesesuaian_Penggunaan_Lahan_Terhadap_RTRW_Kab_Jepara
